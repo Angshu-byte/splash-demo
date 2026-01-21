@@ -1,0 +1,9 @@
+flutter_native_splash:
+  image: assets/images/tree.png
+
+  android: true
+  ios: true
+  web: false   # 👈 explicitly disable for web
+
+  android_12:
+    image: assets/images/tree.png
